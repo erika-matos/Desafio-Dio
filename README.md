@@ -1,4 +1,4 @@
-# Desafio DIO – Classificador de Nível da Heroína 🦸‍♀️
+# Desafio DIO – Classificador de Nível da Heroína 🦸🏿‍♀️
 
 Projeto desenvolvido como desafio prático da plataforma DIO, utilizando
 JavaScript com Node.js.
